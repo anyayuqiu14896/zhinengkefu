@@ -1,0 +1,6 @@
+streamlit>=1.30
+chromadb>=0.4.22,<0.6
+posthog<3.0.0
+sentence-transformers>=3.0,<4.0
+pandas>=1.5
+jieba>=0.42.1
